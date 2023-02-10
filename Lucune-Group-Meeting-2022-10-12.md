@@ -68,14 +68,14 @@
     - Just want “good results” matching data – trim down extra features.
     - In the process of upgrading to 3.3; will report back.
 ### Areas of work
-- Removing extra features (based on polls)
+-  [ ] Removing extra features (based on polls)
     - E.g. Solr7 – missing layering and decoupling?
     - E.g. PHP Solr extension or http://www.solarium-project.org/ (composer)
 - [ ] Fix potential ordering issue of results (Antti-Jussi – based on sorting)
 - [x] Just release the plugin for 3.3.
 - Increasing transparency (logging; interface clarity) and configurability (matching expectations e.g. compared to Drupal integration)
 - Clarify documentation
-    -  [ [ Move into docs hub as a plugin guide
+    -  [ ] Move into docs hub as a plugin guide
     - Deployments
         - Some people will have an institutional Lucene, will not need to learn it, will have expertise
         - Some people will know OJS and will not know anything about Lucene.

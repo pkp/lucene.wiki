@@ -71,11 +71,11 @@
 - Removing extra features (based on polls)
     - E.g. Solr7 – missing layering and decoupling?
     - E.g. PHP Solr extension or http://www.solarium-project.org/ (composer)
-- Fix potential ordering issue of results (Antti-Jussi – based on sorting)
-- Just release the plugin for 3.3.
+- [ ] Fix potential ordering issue of results (Antti-Jussi – based on sorting)
+- [x] Just release the plugin for 3.3.
 - Increasing transparency (logging; interface clarity) and configurability (matching expectations e.g. compared to Drupal integration)
 - Clarify documentation
-    - Move into docs hub as a plugin guide
+    -  [ [ Move into docs hub as a plugin guide
     - Deployments
         - Some people will have an institutional Lucene, will not need to learn it, will have expertise
         - Some people will know OJS and will not know anything about Lucene.
@@ -83,4 +83,4 @@
 - [ ] Richard and Maja use PostgreSQL and report struggles. Include them in community testing.
 - [ ] Alec to confirm that 3.3 plugin works better than 3.2 to Dulip
 - [ ] Lucene plugin should be simplified.
-- [ ] Dulip to get a Mattermost channel going and send invites (probably via Michael)
+- [x] Dulip to get a Mattermost channel going and send invites (probably via Michael)

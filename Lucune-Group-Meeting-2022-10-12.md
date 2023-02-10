@@ -80,7 +80,7 @@
         - Some people will have an institutional Lucene, will not need to learn it, will have expertise
         - Some people will know OJS and will not know anything about Lucene.
 ### Alec’s Notes
-- Richard and Maja use PostgreSQL and report struggles. Include them in community testing.
-- Alec to confirm that 3.3 plugin works better than 3.2 to Dulip
-- Lucene plugin should be simplified.
-- Dulip to get a Mattermost channel going and send invites (probably via Michael)
+- [ ] Richard and Maja use PostgreSQL and report struggles. Include them in community testing.
+- [ ] Alec to confirm that 3.3 plugin works better than 3.2 to Dulip
+- [ ] Lucene plugin should be simplified.
+- [ ] Dulip to get a Mattermost channel going and send invites (probably via Michael)

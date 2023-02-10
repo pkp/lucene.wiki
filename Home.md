@@ -5,4 +5,4 @@
 
 ### Wiki
 
-1. [Plugin Info, Grop meetings etc](https://github.com/pkp/lucene/wiki/Lucene-Plugin-Home)
+1. [Gruop meetings etc](https://github.com/pkp/lucene/wiki/Lucene-Plugin-Home)

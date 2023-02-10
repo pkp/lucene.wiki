@@ -2,7 +2,7 @@
 
 ### Readme
 - [3.3 LTS](https://github.com/pkp/lucene/blob/stable-3_3_0/README.md)
-- [3.2](https://github.com/pkp/lucene/blob/stable-3_2_^/README.md)
+- [3.2](https://github.com/pkp/lucene/blob/stable-3_2_1/README.md)
 
 ### Wiki
 
